@@ -12,7 +12,7 @@ using System.Threading.Tasks;
 
 namespace DVLD_DAL
 {
-    public class People_DAL
+    public class clsPerson_DAL
     {
         //      (int PersonID , string NationalNo , string FirstName , string SecondName ,
         //      string ThirdName, string LastName, DateTime  DateOfBirth , bool Gendor, string Address,
@@ -69,7 +69,7 @@ namespace DVLD_DAL
 
              
             }
-
+            
               
                 
 

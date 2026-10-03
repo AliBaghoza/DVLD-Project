@@ -29,6 +29,15 @@
         private void InitializeComponent()
         {
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.lblCuntry = new System.Windows.Forms.Label();
+            this.lblPhone = new System.Windows.Forms.Label();
+            this.lblDateofBirth = new System.Windows.Forms.Label();
+            this.lblPersonID = new System.Windows.Forms.Label();
+            this.lblAddress = new System.Windows.Forms.Label();
+            this.lblEmail = new System.Windows.Forms.Label();
+            this.lblGendor = new System.Windows.Forms.Label();
+            this.lblNationalNo = new System.Windows.Forms.Label();
+            this.lblName = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.label7 = new System.Windows.Forms.Label();
             this.label10 = new System.Windows.Forms.Label();
@@ -39,15 +48,6 @@
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.lblPersonID = new System.Windows.Forms.Label();
-            this.lblAddress = new System.Windows.Forms.Label();
-            this.lblEmail = new System.Windows.Forms.Label();
-            this.lblGendor = new System.Windows.Forms.Label();
-            this.lblNationalNo = new System.Windows.Forms.Label();
-            this.lblName = new System.Windows.Forms.Label();
-            this.lblCuntry = new System.Windows.Forms.Label();
-            this.lblPhone = new System.Windows.Forms.Label();
-            this.lblDateofBirth = new System.Windows.Forms.Label();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -75,10 +75,110 @@
             this.groupBox1.Controls.Add(this.label2);
             this.groupBox1.Location = new System.Drawing.Point(3, 3);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(830, 325);
+            this.groupBox1.Size = new System.Drawing.Size(830, 298);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Person Information";
+            // 
+            // lblCuntry
+            // 
+            this.lblCuntry.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCuntry.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblCuntry.Location = new System.Drawing.Point(465, 216);
+            this.lblCuntry.Name = "lblCuntry";
+            this.lblCuntry.Size = new System.Drawing.Size(101, 23);
+            this.lblCuntry.TabIndex = 35;
+            this.lblCuntry.Text = "Cuntry";
+            this.lblCuntry.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblPhone
+            // 
+            this.lblPhone.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPhone.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblPhone.Location = new System.Drawing.Point(465, 178);
+            this.lblPhone.Name = "lblPhone";
+            this.lblPhone.Size = new System.Drawing.Size(101, 23);
+            this.lblPhone.TabIndex = 34;
+            this.lblPhone.Text = "Phone";
+            this.lblPhone.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblDateofBirth
+            // 
+            this.lblDateofBirth.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDateofBirth.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblDateofBirth.Location = new System.Drawing.Point(465, 144);
+            this.lblDateofBirth.Name = "lblDateofBirth";
+            this.lblDateofBirth.Size = new System.Drawing.Size(144, 23);
+            this.lblDateofBirth.TabIndex = 33;
+            this.lblDateofBirth.Text = "Date of Birth";
+            this.lblDateofBirth.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblPersonID
+            // 
+            this.lblPersonID.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPersonID.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblPersonID.Location = new System.Drawing.Point(166, 31);
+            this.lblPersonID.Name = "lblPersonID";
+            this.lblPersonID.Size = new System.Drawing.Size(150, 23);
+            this.lblPersonID.TabIndex = 32;
+            this.lblPersonID.Text = "Person ID";
+            this.lblPersonID.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblAddress
+            // 
+            this.lblAddress.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAddress.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblAddress.Location = new System.Drawing.Point(172, 261);
+            this.lblAddress.Name = "lblAddress";
+            this.lblAddress.Size = new System.Drawing.Size(144, 23);
+            this.lblAddress.TabIndex = 31;
+            this.lblAddress.Text = "Address";
+            this.lblAddress.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblEmail
+            // 
+            this.lblEmail.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEmail.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblEmail.Location = new System.Drawing.Point(172, 214);
+            this.lblEmail.Name = "lblEmail";
+            this.lblEmail.Size = new System.Drawing.Size(144, 23);
+            this.lblEmail.TabIndex = 30;
+            this.lblEmail.Text = "Email";
+            this.lblEmail.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblGendor
+            // 
+            this.lblGendor.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblGendor.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblGendor.Location = new System.Drawing.Point(172, 166);
+            this.lblGendor.Name = "lblGendor";
+            this.lblGendor.Size = new System.Drawing.Size(144, 23);
+            this.lblGendor.TabIndex = 29;
+            this.lblGendor.Text = "Gendor";
+            this.lblGendor.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblNationalNo
+            // 
+            this.lblNationalNo.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNationalNo.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblNationalNo.Location = new System.Drawing.Point(172, 119);
+            this.lblNationalNo.Name = "lblNationalNo";
+            this.lblNationalNo.Size = new System.Drawing.Size(144, 23);
+            this.lblNationalNo.TabIndex = 28;
+            this.lblNationalNo.Text = "National No";
+            this.lblNationalNo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            // 
+            // lblName
+            // 
+            this.lblName.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
+            this.lblName.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lblName.Location = new System.Drawing.Point(172, 69);
+            this.lblName.Name = "lblName";
+            this.lblName.Size = new System.Drawing.Size(144, 23);
+            this.lblName.TabIndex = 27;
+            this.lblName.Text = "Name";
+            this.lblName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // pictureBox1
             // 
@@ -198,113 +298,13 @@
             this.label2.Text = "Name:";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // lblPersonID
-            // 
-            this.lblPersonID.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPersonID.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblPersonID.Location = new System.Drawing.Point(166, 31);
-            this.lblPersonID.Name = "lblPersonID";
-            this.lblPersonID.Size = new System.Drawing.Size(150, 23);
-            this.lblPersonID.TabIndex = 32;
-            this.lblPersonID.Text = "Person ID";
-            this.lblPersonID.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblAddress
-            // 
-            this.lblAddress.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAddress.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblAddress.Location = new System.Drawing.Point(172, 261);
-            this.lblAddress.Name = "lblAddress";
-            this.lblAddress.Size = new System.Drawing.Size(144, 23);
-            this.lblAddress.TabIndex = 31;
-            this.lblAddress.Text = "Address";
-            this.lblAddress.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblEmail
-            // 
-            this.lblEmail.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblEmail.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblEmail.Location = new System.Drawing.Point(172, 214);
-            this.lblEmail.Name = "lblEmail";
-            this.lblEmail.Size = new System.Drawing.Size(144, 23);
-            this.lblEmail.TabIndex = 30;
-            this.lblEmail.Text = "Email";
-            this.lblEmail.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblGendor
-            // 
-            this.lblGendor.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblGendor.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblGendor.Location = new System.Drawing.Point(172, 166);
-            this.lblGendor.Name = "lblGendor";
-            this.lblGendor.Size = new System.Drawing.Size(144, 23);
-            this.lblGendor.TabIndex = 29;
-            this.lblGendor.Text = "Gendor";
-            this.lblGendor.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblNationalNo
-            // 
-            this.lblNationalNo.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblNationalNo.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblNationalNo.Location = new System.Drawing.Point(172, 119);
-            this.lblNationalNo.Name = "lblNationalNo";
-            this.lblNationalNo.Size = new System.Drawing.Size(144, 23);
-            this.lblNationalNo.TabIndex = 28;
-            this.lblNationalNo.Text = "National No";
-            this.lblNationalNo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblName
-            // 
-            this.lblName.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.lblName.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblName.Location = new System.Drawing.Point(172, 69);
-            this.lblName.Name = "lblName";
-            this.lblName.Size = new System.Drawing.Size(144, 23);
-            this.lblName.TabIndex = 27;
-            this.lblName.Text = "Name";
-            this.lblName.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblCuntry
-            // 
-            this.lblCuntry.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCuntry.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblCuntry.Location = new System.Drawing.Point(465, 216);
-            this.lblCuntry.Name = "lblCuntry";
-            this.lblCuntry.Size = new System.Drawing.Size(101, 23);
-            this.lblCuntry.TabIndex = 35;
-            this.lblCuntry.Text = "Cuntry";
-            this.lblCuntry.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblPhone
-            // 
-            this.lblPhone.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPhone.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblPhone.Location = new System.Drawing.Point(465, 178);
-            this.lblPhone.Name = "lblPhone";
-            this.lblPhone.Size = new System.Drawing.Size(101, 23);
-            this.lblPhone.TabIndex = 34;
-            this.lblPhone.Text = "Phone";
-            this.lblPhone.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
-            // lblDateofBirth
-            // 
-            this.lblDateofBirth.Font = new System.Drawing.Font("Tahoma", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblDateofBirth.ImageAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblDateofBirth.Location = new System.Drawing.Point(465, 144);
-            this.lblDateofBirth.Name = "lblDateofBirth";
-            this.lblDateofBirth.Size = new System.Drawing.Size(144, 23);
-            this.lblDateofBirth.TabIndex = 33;
-            this.lblDateofBirth.Text = "Date of Birth";
-            this.lblDateofBirth.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            // 
             // Person_Information
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.groupBox1);
             this.Name = "Person_Information";
-            this.Size = new System.Drawing.Size(836, 331);
+            this.Size = new System.Drawing.Size(836, 304);
             this.groupBox1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);

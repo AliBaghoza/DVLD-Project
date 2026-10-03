@@ -15,33 +15,33 @@ namespace DVLD_ConsoleTest
             // اختر الاختبارات التي تريد تشغيلها باستدعاء الدالة الخاصة بها فقط:
 
             // 1. اختبار الإضافة
-            //int createdID = PeopleDAL_Tests.Test_AddNewPerson();
+            int createdID = PeopleDAL_Tests.Test_AddNewPerson();
 
-           // if (createdID != -1)
-           // {
-               // Console.WriteLine(createdID.ToString());
+            if (createdID != -1)
+            {
+                Console.WriteLine(createdID.ToString());
                 // 2. اختبار الجلب بواسطة ID
-               // PeopleDAL_Tests.Test_GetPersonInfoByID(1026);
+                // PeopleDAL_Tests.Test_GetPersonInfoByID(createdID);
 
                 // 3. اختبار التعديل
-               // PeopleDAL_Tests.Test_UpdatePerson(1026);
+                // PeopleDAL_Tests.Test_UpdatePerson(1026);
 
                 // 4. اختبار فحص الوجود
-               // PeopleDAL_Tests.Test_IsPersonExist(1026);
+                // PeopleDAL_Tests.Test_IsPersonExist(1026);
 
                 // 5. اختبار الحذف
-               PeopleDAL_Tests.Test_DeletePerson(1026);
+                //PeopleDAL_Tests.Test_DeletePerson(1026);
 
                 // 6. إعادة فحص الوجود للتأكد من الحذف
-                PeopleDAL_Tests.Test_IsPersonExist(1026);
-           // }
+                // PeopleDAL_Tests.Test_IsPersonExist(1026);
+                // }
 
-            // 7. اختبار الجلب بواسطة الرقم الوطني
-           //PeopleDAL_Tests.Test_GetPersonInfoByNationalNo("N1");
+                // 7. اختبار الجلب بواسطة الرقم الوطني
+                //PeopleDAL_Tests.Test_GetPersonInfoByNationalNo("N1");
 
-            // 8. اختبار جلب جميع الأشخاص
-          // PeopleDAL_Tests.Test_GetAllPersonInfo();
-
+                // 8. اختبار جلب جميع الأشخاص
+                // PeopleDAL_Tests.Test_GetAllPersonInfo();
+            }
             Console.WriteLine("\n==============================================");
             Console.WriteLine("               TESTING ENDED                  ");
             Console.WriteLine("==============================================");
@@ -49,21 +49,17 @@ namespace DVLD_ConsoleTest
         }
     }
 
-    /// <summary>
-    /// كلاس منفصل ومخصص لاختبار دوال People_DAL فقط
-    /// </summary>
+    // كلاس منفصل ومخصص لاختبار دوال People_DAL فقط
     public static class PeopleDAL_Tests
     {
-        // -------------------------------------------------------------
         // 1. دالة اختبار إضافة شخص جديد
-        // -------------------------------------------------------------
         public static int Test_AddNewPerson()
         {
             Console.WriteLine("[TEST 1] Testing AddNewPerson...");
 
             string nationalNo = "N" + new Random().Next(1000, 9999);
 
-            int insertedID = People_DAL.AddNewPerson(
+            int insertedID = clsPerson_DAL.AddNewPerson(
                 nationalNo, "Ali", "Saleh", "Ahmed", "Baghoza",
                 new DateTime(2000, 1, 1), 0, "Yemen",
                 "770000000", "ali@test.com", 1, ""
@@ -77,9 +73,7 @@ namespace DVLD_ConsoleTest
             return insertedID;
         }
 
-        // -------------------------------------------------------------
         // 2. دالة اختبار جلب بيانات شخص بواسطة الـ ID
-        // -------------------------------------------------------------
         public static void Test_GetPersonInfoByID(int personID)
         {
             Console.WriteLine($"[TEST 2] Testing GetPersonInfoByID for ID ({personID})...");
@@ -90,7 +84,7 @@ namespace DVLD_ConsoleTest
             byte gendor = 0;
             int nationalityCountryID = -1;
 
-            bool isFound = People_DAL.GetPersonInfoByID(
+            bool isFound = clsPerson_DAL.GetPersonInfoByID(
                 personID, ref nationalNo, ref firstName, ref secondName, ref thirdName, ref lastName,
                 dateOfBirth, gendor, ref address, ref phone, ref email, nationalityCountryID, ref imagePath
             );
@@ -107,9 +101,7 @@ namespace DVLD_ConsoleTest
             }
         }
 
-        // -------------------------------------------------------------
         // 3. دالة اختبار جلب بيانات شخص بواسطة الرقم الوطني
-        // -------------------------------------------------------------
         public static void Test_GetPersonInfoByNationalNo(string nationalNo)
         {
             Console.WriteLine($"[TEST 3] Testing GetPersonInfoByNationalNo for NationalNo ({nationalNo})...");
@@ -121,7 +113,7 @@ namespace DVLD_ConsoleTest
             byte gendor = 0;
             int nationalityCountryID = -1;
 
-            bool isFound = People_DAL.GetPersonInfoByNationalNo(
+            bool isFound = clsPerson_DAL.GetPersonInfoByNationalNo(
                 nationalNo, ref personID, ref firstName, ref secondName, ref thirdName, ref lastName,
                 dateOfBirth, gendor, ref address, ref phone, ref email, nationalityCountryID, ref imagePath
             );
@@ -138,14 +130,12 @@ namespace DVLD_ConsoleTest
             }
         }
 
-        // -------------------------------------------------------------
         // 4. دالة اختبار تحديث بيانات شخص
-        // -------------------------------------------------------------
         public static void Test_UpdatePerson(int personID)
         {
             Console.WriteLine($"[TEST 4] Testing UpdatePerson for ID ({personID})...");
 
-            bool isUpdated = People_DAL.UpdatePerson(personID,
+            bool isUpdated = clsPerson_DAL.UpdatePerson(personID,
                 "N9999", "Ali (Updated)", "Saleh", "Ahmed", "Baghoza",
                 new DateTime(2000, 1, 1), 0, "Yemen - Mukalla",
                 "771111111", "ali_updated@test.com", 1, "C:\\img.jpg"
@@ -157,14 +147,12 @@ namespace DVLD_ConsoleTest
                 Console.WriteLine($" --> FAILED: Could not update person ID ({personID}).\n");
         }
 
-        // -------------------------------------------------------------
         // 5. دالة اختبار التأكد من وجود شخص في قاعدة البيانات
-        // -------------------------------------------------------------
         public static void Test_IsPersonExist(int personID)
         {
             Console.WriteLine($"[TEST 5] Testing IsContactExist for ID ({personID})...");
 
-            bool exists = People_DAL.IsContactExist(personID);
+            bool exists = clsPerson_DAL.IsContactExist(personID);
 
             if (exists)
                 Console.WriteLine($" --> INFO: Record for ID ({personID}) EXISTS.\n");
@@ -172,14 +160,12 @@ namespace DVLD_ConsoleTest
                 Console.WriteLine($" --> INFO: Record for ID ({personID}) DOES NOT EXIST.\n");
         }
 
-        // -------------------------------------------------------------
         // 6. دالة اختبار جلب جدول جميع الأشخاص
-        // -------------------------------------------------------------
         public static void Test_GetAllPersonInfo()
         {
             Console.WriteLine("[TEST 6] Testing GetAllPersonInfo...");
 
-            DataTable dt = People_DAL.GetAllPersonInfo();
+            DataTable dt = clsPerson_DAL.GetAllPersonInfo();
 
             if (dt != null)
                 Console.WriteLine($" --> SUCCESS: Retrieved DataTable with ({dt.Rows.Count}) rows.\n");
@@ -187,14 +173,12 @@ namespace DVLD_ConsoleTest
                 Console.WriteLine(" --> FAILED: DataTable returned null.\n");
         }
 
-        // -------------------------------------------------------------
         // 7. دالة اختبار حذف شخص
-        // -------------------------------------------------------------
         public static void Test_DeletePerson(int personID)
         {
             Console.WriteLine($"[TEST 7] Testing DeletePerson for ID ({personID})...");
 
-            bool isDeleted = People_DAL.DeletePerson(personID);
+            bool isDeleted = clsPerson_DAL.DeletePerson(personID);
 
             if (isDeleted)
                 Console.WriteLine($" --> SUCCESS: Person ID ({personID}) deleted successfully.\n");

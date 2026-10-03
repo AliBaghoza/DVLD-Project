@@ -17,6 +17,9 @@ namespace DVLD_Presentation
             InitializeComponent();
         }
 
-        
+        private void Add_Update_Person_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
