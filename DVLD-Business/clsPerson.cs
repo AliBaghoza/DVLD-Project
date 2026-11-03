@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -10,7 +11,7 @@ namespace DVLD_Business
     public class clsPerson
     {
        enum enMode { AddNew , Update};
-       public int PersonID {  get; }
+       public int PersonID { get; private set; }
        public string NationalNo {  get; set; }
        public string FirstName {  get; set; }
        public string SecondName {  get; set; }
@@ -69,16 +70,60 @@ namespace DVLD_Business
         private bool _AddNewPerson()
         {
 
-            
-               this.PersonID = clsPerson_DAL.AddNewPerson(this.NationalNo, this.FirstName, this.SecondName, this.ThirdName, this.LastName, this.DateOfBirth, this.Gendor, this.Address,
-                                        this.Phone, this.Email, this.NationalityCountryID, this.ImagePath);
-              return (this.PersonID != -1);                             
+
+            this.PersonID = clsPerson_DAL.AddNewPerson(this.NationalNo, this.FirstName, this.SecondName, this.ThirdName, this.LastName, this.DateOfBirth, this.Gendor, this.Address,
+                                     this.Phone, this.Email, this.NationalityCountryID, this.ImagePath);
+            return (this.PersonID != -1);
         }
 
 
+        public static DataTable GetPeopleInfo()
+        {
+            return clsPerson_DAL.GetAllPersonInfo();
+        }
 
 
+        public static clsPerson Find(int id) // What Happing if its not found
+        {
+            int PersonID = id;
+            string NationalNo = " ";
+            string FirstName = "", SecondName = "", ThirdName = "", LastName = "";
+            DateTime DateOfBirth = DateTime.Now;
+            byte Gendor = 0;
+            string Address = "", Phone = "", Email = "";
+            int NationalityCountryID = -1;
+            string ImagePath = "";
 
+            if(clsPerson_DAL.GetPersonInfoByID(PersonID, ref NationalNo,ref FirstName, ref SecondName, ref ThirdName, ref LastName, 
+                           ref DateOfBirth, ref Gendor, ref Address, ref Phone, ref Email, ref NationalityCountryID, ref ImagePath))
+            
+                return new clsPerson(PersonID, NationalNo, FirstName, SecondName, ThirdName, LastName,
+                           DateOfBirth, Gendor, Address, Phone, Email, NationalityCountryID, ImagePath);
+            else 
+               
+                return null;
+        }
+
+        public static clsPerson Find(string nationalNo) // What Happing if its not found? will return mull object
+        {
+            int PersonID = -1;
+            string NationalNo = nationalNo;
+            string FirstName = "", SecondName = "", ThirdName = "", LastName = "";
+            DateTime DateOfBirth = DateTime.Now;
+            byte Gendor = 0;
+            string Address = "", Phone = "", Email = "";
+            int NationalityCountryID = -1;
+            string ImagePath = "";
+
+            if (clsPerson_DAL.GetPersonInfoByNationalNo(NationalNo , ref PersonID , ref FirstName, ref SecondName, ref ThirdName, ref LastName,
+                           ref DateOfBirth, ref Gendor, ref Address, ref Phone, ref Email, ref NationalityCountryID, ref ImagePath))
+
+                return new clsPerson(PersonID, NationalNo, FirstName, SecondName, ThirdName, LastName,
+                           DateOfBirth, Gendor, Address, Phone, Email, NationalityCountryID, ImagePath);
+            else
+
+                return null;
+        }
 
 
 

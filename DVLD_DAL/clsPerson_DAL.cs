@@ -19,8 +19,8 @@ namespace DVLD_DAL
         //      string Phone, string Email, int NationalityCountryID, string ImagePath)
 
         public static bool GetPersonInfoByID(int PersonID,ref string  NationalNo, ref string FirstName, ref string SecondName,
-                                     ref string ThirdName, ref string LastName, DateTime  DateOfBirth , byte Gendor, ref string Address,
-                                     ref string Phone, ref string Email, int NationalityCountryID, ref string ImagePath)
+                                     ref string ThirdName, ref string LastName, ref DateTime  DateOfBirth , ref byte Gendor, ref string Address,
+                                     ref string Phone, ref string Email, ref int NationalityCountryID, ref string ImagePath)
         {
             bool isFound = false;
             using (SqlConnection conn = new SqlConnection(clsDataAccessSetting.ConnString))
@@ -78,8 +78,8 @@ namespace DVLD_DAL
         }
 
         public static bool GetPersonInfoByNationalNo(string NationalNo,  ref int PersonID, ref string FirstName, ref string SecondName,
-                                     ref string ThirdName, ref string LastName, DateTime DateOfBirth, byte Gendor, ref string Address,
-                                     ref string Phone, ref string Email, int NationalityCountryID, ref string ImagePath)
+                                     ref string ThirdName, ref string LastName, ref DateTime DateOfBirth, ref byte Gendor, ref string Address,
+                                     ref string Phone, ref string Email, ref int NationalityCountryID, ref string ImagePath)
         {
             bool isFound = false;
             using (SqlConnection conn = new SqlConnection(clsDataAccessSetting.ConnString))
