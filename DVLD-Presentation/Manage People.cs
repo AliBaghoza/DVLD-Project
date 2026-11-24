@@ -29,6 +29,7 @@ namespace DVLD_Presentation
                 frmAdd_Update_Person = new Add_Update_Person(-1);
                frmAdd_Update_Person.MdiParent = this.MdiParent;
                 frmAdd_Update_Person.Show();
+                _ReLoadDGV();
             }
             else
             {
@@ -51,6 +52,7 @@ namespace DVLD_Presentation
             frmAdd_Update_Person = new Add_Update_Person((int)dataGridView1.CurrentRow.Cells[0].Value);
             frmAdd_Update_Person.MdiParent = this.MdiParent;
             frmAdd_Update_Person.Show();
+            _ReLoadDGV();
         }
     }
 }

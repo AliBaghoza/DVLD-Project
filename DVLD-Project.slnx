@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="D:/Programming/DVLD-Project/DVLD-Business/DVLD-Business.csproj" Id="21be084e-15ea-488d-8c6e-1f001ee10e26" />
-  <Project Path="D:/Programming/DVLD-Project/DVLD-Presentation/DVLD-Presentation.csproj" Id="2ada98bb-3a63-4282-9154-8fb01c9fbc3d" />
-  <Project Path="D:/Programming/DVLD-Project/DVLD_DAL/DVLD_DAL.csproj" Id="ec6f2543-5a8b-4167-88b0-1f4328d24ee6" />
-  <Project Path="D:/Programming/DVLD-Project/Testing/Testing.csproj" Id="bbf351bb-0a7c-4d7f-8dc1-8db9e27f4ec2" />
+  <Project Path="DVLD-Business/DVLD-Business.csproj" Id="21be084e-15ea-488d-8c6e-1f001ee10e26" />
+  <Project Path="DVLD-Presentation/DVLD-Presentation.csproj" Id="2ada98bb-3a63-4282-9154-8fb01c9fbc3d" />
+  <Project Path="DVLD_DAL/DVLD_DAL.csproj" Id="ec6f2543-5a8b-4167-88b0-1f4328d24ee6" />
+  <Project Path="Testing/Testing.csproj" Id="bbf351bb-0a7c-4d7f-8dc1-8db9e27f4ec2" />
 </Solution>

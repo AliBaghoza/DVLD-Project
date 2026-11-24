@@ -3,8 +3,10 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics.Contracts;
 using System.Drawing;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -43,28 +45,53 @@ namespace DVLD_Presentation
 
         private void Save()
         {
-            if (_Mode == enMode.AddNew)
-            {
-                _Person = new clsPerson();
-                _Person.FirstName = txtFirstName.Text ;
-                _Person.SecondName = txtSecundName.Text;
-                _Person.ThirdName = txtThiredName.Text;
-                _Person.LastName = txtLastName.Text;
-                _Person.NationalNo = txtNationalNo.Text;
-                _Person.DateOfBirth = dtpDateofBirth.Value;
-            }
+            _Person.FirstName = txtFirstName.Text;
+            _Person.SecondName = txtSecundName.Text;
+            _Person.ThirdName = txtThiredName.Text;
+            _Person.LastName = txtLastName.Text;
+            _Person.NationalNo = txtNationalNo.Text;
+            _Person.DateOfBirth = dtpDateofBirth.Value;
+
+            if (rbMale.Checked == true )
+                _Person.Gendor = 0;
+            else
+                _Person.Gendor = 1;
+
+            _Person.Phone = txtPhone.Text;
+            _Person.Email = txtEmail.Text;
+
+            _Person.NationalityCountryID = clsCountries.Find(cbCuntry.SelectedIndex).CountryID;
+            _Person.Address = txtAddress.Text;
+
+            if (_Person.Save())
+                MessageBox.Show("Data Saved Successfully.");
+            else
+                MessageBox.Show("Error: Data Is not Saved Successfully.");
+
+            _Mode = enMode.Update;
+            lplTitel.Text = "Update Person";
+            lbPersonID.Text = _Person.PersonID.ToString();
+
+            
         }
 
         private void _Load()
         {
             _FillCountriesInComoboBox();
             if (_Mode == enMode.AddNew)
+            {
+                _Person = new clsPerson();
                 cbCuntry.SelectedIndex = 190;
-
+                return;
+            }
             _Person = clsPerson.Find(_PersonID);
 
-
-            if (_Person != null )
+            if (_Person == null )
+            {
+                MessageBox.Show($"This Form will be close , because No ID: {_PersonID}");
+                this.Close();
+            }
+            else
             {
                 lplTitel.Text = "Update Person";
                 _Person = clsPerson.Find(_PersonID);
@@ -83,12 +110,13 @@ namespace DVLD_Presentation
 
                 txtPhone.Text = _Person.Phone;
                 txtEmail.Text = _Person.Email;
-                cbCuntry.SelectedIndex = cbCuntry.FindString(clsCountries.Find( _Person.NationalityCountryID).CountryName);
+                cbCuntry.SelectedIndex = cbCuntry.FindString(clsCountries.Find(_Person.NationalityCountryID).CountryName);
                 txtAddress.Text = _Person.Address;
             }
-
             
-
+            
+            
+            
         }
 
         private void Add_Update_Person_Load(object sender, EventArgs e)
@@ -101,6 +129,9 @@ namespace DVLD_Presentation
             this.Close();
         }
 
-     
+        private void btnSave_Click(object sender, EventArgs e)
+        {
+            Save();
+        }
     }
 }

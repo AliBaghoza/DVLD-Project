@@ -76,7 +76,31 @@ namespace DVLD_Business
             return (this.PersonID != -1);
         }
 
+        private bool _UpdatePerson()
+        {
 
+            return (clsPerson_DAL.UpdatePerson(this.PersonID,this.NationalNo, this.FirstName, this.SecondName, this.ThirdName, this.LastName, this.DateOfBirth, this.Gendor, this.Address,
+                                     this.Phone, this.Email, this.NationalityCountryID, this.ImagePath));
+        }
+
+        public bool Save()
+        {
+            switch (_Mode)
+            {
+                case enMode.AddNew:
+                    if(this._AddNewPerson())
+                    {
+                        this._Mode = enMode.Update;
+                        return true;
+                    }
+                    else
+                    { return false; }
+                case enMode.Update:
+                    return _UpdatePerson();
+            }
+
+            return false;
+        }
         public static DataTable GetPeopleInfo()
         {
             return clsPerson_DAL.GetAllPersonInfo();

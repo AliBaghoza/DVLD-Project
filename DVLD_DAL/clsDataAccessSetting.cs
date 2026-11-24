@@ -8,7 +8,7 @@ namespace DVLD_DAL
 {
     public static class clsDataAccessSetting
     {
-        public static string ConnString { get; } = "server = . ; Database = DVLD ; User Id = sa ; Password = 123456 ";
+        public static string ConnString { get; } = "server = . ; Database = DVLD ; User Id = sa ; Password = sa123456 ";
 
 
     }
