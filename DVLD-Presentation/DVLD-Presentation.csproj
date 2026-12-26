@@ -55,43 +55,43 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Add-Update-Person.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Add-Update-Person.Designer.cs">
-      <DependentUpon>Add-Update-Person.cs</DependentUpon>
-    </Compile>
     <Compile Include="Main.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Main.Designer.cs">
       <DependentUpon>Main.cs</DependentUpon>
     </Compile>
-    <Compile Include="Manage People.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Manage People.Designer.cs">
-      <DependentUpon>Manage People.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Person-Information.cs">
+    <Compile Include="Peaple\Controls\ctrlPerson-Information.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Person-Information.Designer.cs">
-      <DependentUpon>Person-Information.cs</DependentUpon>
+    <Compile Include="Peaple\Controls\ctrlPerson-Information.Designer.cs">
+      <DependentUpon>ctrlPerson-Information.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Peaple\frmAdd-Update-Person.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Peaple\frmAdd-Update-Person.Designer.cs">
+      <DependentUpon>frmAdd-Update-Person.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Peaple\frmListPeople.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Peaple\frmListPeople.Designer.cs">
+      <DependentUpon>frmListPeople.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Add-Update-Person.resx">
-      <DependentUpon>Add-Update-Person.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Main.resx">
       <DependentUpon>Main.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Manage People.resx">
-      <DependentUpon>Manage People.cs</DependentUpon>
+    <EmbeddedResource Include="Peaple\Controls\ctrlPerson-Information.resx">
+      <DependentUpon>ctrlPerson-Information.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Person-Information.resx">
-      <DependentUpon>Person-Information.cs</DependentUpon>
+    <EmbeddedResource Include="Peaple\frmAdd-Update-Person.resx">
+      <DependentUpon>frmAdd-Update-Person.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Peaple\frmListPeople.resx">
+      <DependentUpon>frmListPeople.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

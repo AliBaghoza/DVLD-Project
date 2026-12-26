@@ -1,6 +1,6 @@
 ﻿namespace DVLD_Presentation
 {
-    partial class Add_Update_Person
+    partial class frmAdd_Update_Person
     {
         /// <summary>
         /// Required designer variable.
@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.lplTitel = new System.Windows.Forms.Label();
             this.lbPersonID = new System.Windows.Forms.Label();
             this.txtFirstName = new System.Windows.Forms.TextBox();
@@ -60,8 +61,10 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
+            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
             // 
             // lplTitel
@@ -93,6 +96,7 @@
             this.txtFirstName.Name = "txtFirstName";
             this.txtFirstName.Size = new System.Drawing.Size(170, 24);
             this.txtFirstName.TabIndex = 7;
+            this.txtFirstName.Validating += new System.ComponentModel.CancelEventHandler(this.tbValidating);
             // 
             // txtSecundName
             // 
@@ -100,6 +104,7 @@
             this.txtSecundName.Name = "txtSecundName";
             this.txtSecundName.Size = new System.Drawing.Size(170, 24);
             this.txtSecundName.TabIndex = 8;
+            this.txtSecundName.Validating += new System.ComponentModel.CancelEventHandler(this.tbValidating);
             // 
             // txtThiredName
             // 
@@ -114,6 +119,7 @@
             this.txtLastName.Name = "txtLastName";
             this.txtLastName.Size = new System.Drawing.Size(170, 24);
             this.txtLastName.TabIndex = 10;
+            this.txtLastName.Validating += new System.ComponentModel.CancelEventHandler(this.tbValidating);
             // 
             // txtNationalNo
             // 
@@ -128,6 +134,7 @@
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(199, 24);
             this.txtEmail.TabIndex = 12;
+            this.txtEmail.Validating += new System.ComponentModel.CancelEventHandler(this.tbValidating);
             // 
             // groupBox1
             // 
@@ -211,6 +218,7 @@
             // 
             // cbCuntry
             // 
+            this.cbCuntry.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cbCuntry.FormattingEnabled = true;
             this.cbCuntry.Location = new System.Drawing.Point(544, 169);
             this.cbCuntry.Name = "cbCuntry";
@@ -223,6 +231,7 @@
             this.txtPhone.Name = "txtPhone";
             this.txtPhone.Size = new System.Drawing.Size(170, 24);
             this.txtPhone.TabIndex = 23;
+            this.txtPhone.Validating += new System.ComponentModel.CancelEventHandler(this.tbValidating);
             // 
             // label15
             // 
@@ -323,6 +332,7 @@
             this.txtAddress.Name = "txtAddress";
             this.txtAddress.Size = new System.Drawing.Size(551, 76);
             this.txtAddress.TabIndex = 16;
+            this.txtAddress.Validating += new System.ComponentModel.CancelEventHandler(this.tbValidating);
             // 
             // label10
             // 
@@ -430,7 +440,11 @@
             this.label7.Text = "Person ID :";
             this.label7.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // Add_Update_Person
+            // errorProvider1
+            // 
+            this.errorProvider1.ContainerControl = this;
+            // 
+            // frmAdd_Update_Person
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -440,13 +454,14 @@
             this.Controls.Add(this.lplTitel);
             this.Controls.Add(this.groupBox1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
-            this.Name = "Add_Update_Person";
+            this.Name = "frmAdd_Update_Person";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Add_Update_Person";
             this.Load += new System.EventHandler(this.Add_Update_Person_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -485,5 +500,6 @@
         private System.Windows.Forms.RadioButton rbFemale;
         private System.Windows.Forms.RadioButton rbMale;
         private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.ErrorProvider errorProvider1;
     }
 }

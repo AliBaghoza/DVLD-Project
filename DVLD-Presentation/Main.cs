@@ -23,19 +23,12 @@ namespace DVLD_Presentation
 
         }
 
-        private Manage_People frmManage_People ;
         private void peopleToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            if(frmManage_People == null || frmManage_People.IsDisposed)
-            {
-                frmManage_People = new Manage_People();
-                frmManage_People.MdiParent = this;
-                frmManage_People.Show();
-            }
-            else
-            {
-                frmManage_People.Activate();
-            }
+          
+           frmListPeople Manage_People = new frmListPeople();
+           Manage_People.ShowDialog();
+           
         }
     }
 }

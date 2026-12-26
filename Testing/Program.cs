@@ -86,7 +86,7 @@ namespace DVLD_ConsoleTest
 
             bool isFound = clsPerson_DAL.GetPersonInfoByID(
                 personID, ref nationalNo, ref firstName, ref secondName, ref thirdName, ref lastName,
-                dateOfBirth, gendor, ref address, ref phone, ref email, nationalityCountryID, ref imagePath
+                ref dateOfBirth, ref gendor, ref address, ref phone, ref email,ref nationalityCountryID, ref imagePath
             );
 
             if (isFound)
@@ -115,7 +115,7 @@ namespace DVLD_ConsoleTest
 
             bool isFound = clsPerson_DAL.GetPersonInfoByNationalNo(
                 nationalNo, ref personID, ref firstName, ref secondName, ref thirdName, ref lastName,
-                dateOfBirth, gendor, ref address, ref phone, ref email, nationalityCountryID, ref imagePath
+                ref dateOfBirth, ref gendor, ref address, ref phone, ref email, ref nationalityCountryID, ref imagePath
             );
 
             if (isFound)
