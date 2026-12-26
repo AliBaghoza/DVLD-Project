@@ -1,6 +1,6 @@
 ﻿namespace DVLD_Presentation
 {
-    partial class Person_Information
+    partial class ctrlPerson_Information
     {
         /// <summary> 
         /// Required designer variable.

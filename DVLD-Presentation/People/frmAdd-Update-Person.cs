@@ -13,7 +13,7 @@ using System.Windows.Forms;
 
 namespace DVLD_Presentation
 {
-    public partial class Add_Update_Person : Form
+    public partial class frmAdd_Update_Person : Form
     {
 
         public enum enMode { AddNew = 0, Update = 1 };
@@ -21,7 +21,7 @@ namespace DVLD_Presentation
 
         int _PersonID;
         clsPerson _Person;
-        public Add_Update_Person(int ID)
+        public frmAdd_Update_Person(int ID)
         {
             InitializeComponent();
             
@@ -132,6 +132,21 @@ namespace DVLD_Presentation
         private void btnSave_Click(object sender, EventArgs e)
         {
             Save();
+        }
+
+        private void tbValidating(object sender, CancelEventArgs e)
+        {
+            if(string.IsNullOrWhiteSpace(txtFirstName.Text))
+            {
+                errorProvider1.SetError(txtFirstName, "This feald is Required.");
+               // e.Cancel = true;
+            }
+            else
+            {
+                
+                
+                errorProvider1.SetError(txtFirstName, "");
+            }
         }
     }
 }
