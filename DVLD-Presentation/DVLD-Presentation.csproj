@@ -61,22 +61,22 @@
     <Compile Include="Main.Designer.cs">
       <DependentUpon>Main.cs</DependentUpon>
     </Compile>
-    <Compile Include="Peaple\Controls\ctrlPerson-Information.cs">
+    <Compile Include="People\Controls\ctrlPerson-Information.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Peaple\Controls\ctrlPerson-Information.Designer.cs">
+    <Compile Include="People\Controls\ctrlPerson-Information.Designer.cs">
       <DependentUpon>ctrlPerson-Information.cs</DependentUpon>
     </Compile>
-    <Compile Include="Peaple\frmAdd-Update-Person.cs">
+    <Compile Include="People\frmAdd-Update-Person.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Peaple\frmAdd-Update-Person.Designer.cs">
+    <Compile Include="People\frmAdd-Update-Person.Designer.cs">
       <DependentUpon>frmAdd-Update-Person.cs</DependentUpon>
     </Compile>
-    <Compile Include="Peaple\frmListPeople.cs">
+    <Compile Include="People\frmListPeople.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Peaple\frmListPeople.Designer.cs">
+    <Compile Include="People\frmListPeople.Designer.cs">
       <DependentUpon>frmListPeople.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
@@ -84,13 +84,13 @@
     <EmbeddedResource Include="Main.resx">
       <DependentUpon>Main.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Peaple\Controls\ctrlPerson-Information.resx">
+    <EmbeddedResource Include="People\Controls\ctrlPerson-Information.resx">
       <DependentUpon>ctrlPerson-Information.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Peaple\frmAdd-Update-Person.resx">
+    <EmbeddedResource Include="People\frmAdd-Update-Person.resx">
       <DependentUpon>frmAdd-Update-Person.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Peaple\frmListPeople.resx">
+    <EmbeddedResource Include="People\frmListPeople.resx">
       <DependentUpon>frmListPeople.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
